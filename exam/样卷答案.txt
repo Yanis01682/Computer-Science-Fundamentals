@@ -1,0 +1,47 @@
+1st PART:
+  1~4. A C B C
+  5. CECDBADCD
+  6~8. D C A 
+  9. B A B D
+  10. B
+  
+2nd PART:
+  1. 01010110 11101001 00000000
+  2. 01001101 00011100 01111010
+  3. 尾数的第1位始终为 1，浪费了 1 个 bit；默认的前导1不再需要存储，使有效数字增加1位。
+ 
+3rd PART:
+  1. X>0 X=X-1 X=X+1
+  2.1 Y=5 Z=6
+  2.2 if(X<10) then (X=10)
+
+4th PART:
+  1. A5 B1 8A 31 4A
+  2. Yes
+  3. B
+
+5th PART:
+  1. (从12点方向右侧开始顺时针) LLEELKGROMV
+  2. 7
+  3. BCAD
+  4. 28 39 25
+
+6th PART:
+  1. 
+    第二层: 013425786 H=6    123405786 H=4
+    第三层: 123045786 H=6    123450786 H=4    123485706 H=6
+    第四层: 123456780 H=4    120453786 H=6
+  2.
+    3 15,7,2
+	4 15,7
+	5 15,4
+	6 15
+	7 16
+	8 18
+	9 [empty stack]
+  3.
+    if (node is not NIL) then (
+      visit(node)
+      PreorderTraverseRecursive(node.left)
+      PreorderTraverseRecursive(node.right)
+    )
