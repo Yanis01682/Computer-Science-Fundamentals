@@ -7,6 +7,7 @@ Course-related files for Tsinghua University **Computer Science Fundamentals**, 
 - `lectures/`: lecture slides
 - `homework/`: homework files and analysis documents
 - `exams/`: exam review materials
+- `references/`: supplementary textbooks and reference files
 
 ---
 
